@@ -35,4 +35,4 @@ from this page all
 
 <!-- https://rausgegangen.de/locations/donau-film-und-sterne-open-air-kino/ -->
 <!-- https://www.kinoprogramm.com/kino/ulm/open-air-kino-in-der-wilhelmsburg-91970 -->
-
+<!-- https://www.labrassbanda.com/#Events -->
