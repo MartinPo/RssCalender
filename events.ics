@@ -5,267 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Events rund um Ulm
 X-WR-TIMEZONE:Europe/Berlin
-X-WR-CALDESC:Automatisch generierte Event-Liste fur Ulm und Neu-Ulm - Updated November 11, 2026
+X-WR-CALDESC:Automatisch generierte Event-Liste fur Ulm und Neu-Ulm - Updated December 9\, 2026
 
 BEGIN:VEVENT
-UID:ulm-event-el-flecha-negra-2026-11-13-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261113T200000
-DTEND:20261113T220000
-SUMMARY:El Flecha Negra
-DESCRIPTION:World-Pop
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,WORLD-POP
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-jan-klare-kind-2026-11-13-sauschdall-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261113T200000
-DTEND:20261113T220000
-SUMMARY:Jan Klare KIND
-DESCRIPTION:Chamber-Jazz
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Sauschdall\, Ulm
-CATEGORIES:CONCERT,CHAMBER-JA
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-rocknacht-7-years-bad-luck-2026-11-13-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261113T200000
-DTEND:20261113T220000
-SUMMARY:Rocknacht: 7 Years Bad Luck
-DESCRIPTION:A
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,A
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-brokof-2026-11-14-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261114T200000
-DTEND:20261114T220000
-SUMMARY:Brokof
-DESCRIPTION:Indie-Rock
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,INDIE-ROCK
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-hagen-rether-2026-11-15-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261115T200000
-DTEND:20261115T220000
-SUMMARY:Hagen Rether
-DESCRIPTION:Kabarett
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,KABARETT
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-traces-of-an-echo-2026-11-15-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261115T200000
-DTEND:20261115T220000
-SUMMARY:Traces Of An Echo
-DESCRIPTION:Jazz-Brunch/10 Uhr
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,JAZZ-BRUNC
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-sal-2026-11-19-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261119T200000
-DTEND:20261119T220000
-SUMMARY:Salò
-DESCRIPTION:Punk-Pop/A
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,PUNK-POP
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-ansa-sauermann-2026-11-19-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261119T200000
-DTEND:20261119T220000
-SUMMARY:Ansa Sauermann
-DESCRIPTION:Singer/Songwriter
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,SINGER
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-jan-philipp-zymny-2026-11-20-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261120T200000
-DTEND:20261120T220000
-SUMMARY:Jan Philipp Zymny
-DESCRIPTION:Comedy
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,COMEDY
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-bunglebrothers-2026-11-20-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261120T200000
-DTEND:20261120T220000
-SUMMARY:Bunglebrothers
-DESCRIPTION:Hip Hop
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,HIP HOP
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-eure-mtter-2026-11-21-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261121T200000
-DTEND:20261121T220000
-SUMMARY:Eure Mütter
-DESCRIPTION:Comedy
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,COMEDY
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-sassafrass-2026-11-21-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261121T200000
-DTEND:20261121T220000
-SUMMARY:Sassafrass
-DESCRIPTION:Ska-Punk
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,SKA-PUNK
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-bosse-2026-11-25-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261125T200000
-DTEND:20261125T220000
-SUMMARY:Bosse
-DESCRIPTION:Singer/Songwriter
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,SINGER
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-rian-2026-11-27-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261127T200000
-DTEND:20261127T220000
-SUMMARY:Rian
-DESCRIPTION:Singer-Songwriter/A
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,SINGER-SON
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-folknfun-2026-11-27-sauschdall-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261127T200000
-DTEND:20261127T220000
-SUMMARY:Folk'n'Fun
-DESCRIPTION:Irish-Folk
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Sauschdall\, Ulm
-CATEGORIES:CONCERT,IRISH-FOLK
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-robbi-amp-friends-2026-11-28-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261128T200000
-DTEND:20261128T220000
-SUMMARY:Robbi &amp\; Friends
-DESCRIPTION:Rock-Oldies
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,ROCK-OLDIE
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-krash-karma-2026-11-28-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261128T200000
-DTEND:20261128T220000
-SUMMARY:Krash Karma
-DESCRIPTION:Alternative-Rock/Metal/USA-D
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,ALTERNATIV
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-emanzenpanzer-the-love-bites-2026-11-28-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261128T200000
-DTEND:20261128T220000
-SUMMARY:Emanzenpanzer\, The Love Bites
-DESCRIPTION:2 x Punkrock
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,2 X PUNKRO
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-kinderzimmer-productions-2026-12-02-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261202T200000
-DTEND:20261202T220000
-SUMMARY:Kinderzimmer Productions
-DESCRIPTION:Ulmer Hip Hop-Urgestein
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,ULMER HIP 
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-sarah-straub-2026-12-04-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261204T200000
-DTEND:20261204T220000
-SUMMARY:Sarah Straub
-DESCRIPTION:Liedermacherin
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,LIEDERMACH
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-low-key-orchestra-2026-12-05-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261205T200000
-DTEND:20261205T220000
-SUMMARY:Low Key Orchestra
-DESCRIPTION:Indie-Folk / Solo-Show
-URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,INDIE-FOLK
-END:VEVENT
-
-BEGIN:VEVENT
-UID:ulm-event-avatar-2026-12-10-roxy-ulm
-DTSTAMP:20261111T030601Z
+UID:ulm-event-avatar-support-neckbreakker-2026-12-10-roxy-ulm
+DTSTAMP:20261209T030000Z
 DTSTART:20261210T200000
 DTEND:20261210T220000
-SUMMARY:Avatar
-DESCRIPTION:Metal/SWE
+SUMMARY:Avatar (Support: Neckbreakker)
+DESCRIPTION:Metal
 URL:https://www.hinterland-rocks.de/clubland/ulm/
 LOCATION:Roxy\, Ulm
 CATEGORIES:CONCERT,METAL
@@ -273,31 +21,103 @@ END:VEVENT
 
 BEGIN:VEVENT
 UID:ulm-event-oskar-haag-2026-12-11-roxy-ulm
-DTSTAMP:20261111T030601Z
+DTSTAMP:20261209T030000Z
 DTSTART:20261211T200000
 DTEND:20261211T220000
 SUMMARY:Oskar Haag
-DESCRIPTION:Singer/Songwriter - Indie-Pop
+DESCRIPTION:Singer/Songwriter\, Indie-Pop
 URL:https://www.hinterland-rocks.de/clubland/ulm/
 LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,SINGER
+CATEGORIES:CONCERT,INDIE-POP
 END:VEVENT
 
 BEGIN:VEVENT
-UID:ulm-event-joy-bogat-2026-12-11-roxy-ulm
-DTSTAMP:20261111T030601Z
+UID:ulm-event-ass-dur-weihnachtsshow-2026-12-11-roxy-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261211T200000
+DTEND:20261211T220000
+SUMMARY:Ass-Dur: Weihnachtsshow
+DESCRIPTION:Musikkabarett (ausverkauft)
+URL:https://www.hinterland-rocks.de/clubland/ulm/
+LOCATION:Roxy\, Ulm
+CATEGORIES:CONCERT,CABARET
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-joy-bogat-2026-12-11-aegis-cafe-ulm
+DTSTAMP:20261209T030000Z
 DTSTART:20261211T200000
 DTEND:20261211T220000
 SUMMARY:Joy Bogat
-DESCRIPTION:Singer/Songwriterin - Soul\, RnB
+DESCRIPTION:Singer/Songwriterin\, Soul\, RnB
 URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,SINGER
+LOCATION:Aegis Cafe\, Ulm
+CATEGORIES:CONCERT,SOUL
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-bap-funfzig-jahre-bap-die-zielgerade-2026-12-11-ratiopharm-arena-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261211T200000
+DTEND:20261211T220000
+SUMMARY:BAP: Fünfzig Jahre BAP - Die Zielgerade
+DESCRIPTION:Kölsch-Rock
+URL:https://www.hinterland-rocks.de/clubland/ulm/
+LOCATION:Ratiopharm-Arena\, Neu-Ulm
+CATEGORIES:CONCERT,ROCK
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-soul-funkation-2026-12-11-gold-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261211T200000
+DTEND:20261211T220000
+SUMMARY:Soul Funkation
+DESCRIPTION:DJ
+URL:https://dasgold.org/programm/
+LOCATION:GOLD\, Neu-Ulm
+CATEGORIES:PARTY,SOUL-FUNK
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-catacombs-of-metal-vorago-haemalharia-mo-2026-12-12-cat-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261212T200000
+DTEND:20261212T220000
+SUMMARY:CATacombs Of Metal: Vorago\, Haemalharia\, Modfälld\, Serpentiabolus\, KVR
+DESCRIPTION:Metal
+URL:https://www.hinterland-rocks.de/clubland/ulm/
+LOCATION:CAT\, Ulm
+CATEGORIES:CONCERT,METAL
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-blood-sugar-sex-magic-2026-12-12-bonanzbar-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261212T200000
+DTEND:20261212T220000
+SUMMARY:Blood Sugar Sex Magic
+DESCRIPTION:Red Hot Chili Peppers Tribute
+URL:https://www.hinterland-rocks.de/clubland/ulm/
+LOCATION:Bonanzbar\, Neu-Ulm
+CATEGORIES:CONCERT,TRIBUTE
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-testrun-1-scalito-vali-dj-prime-heiko-on-2026-12-12-hemperium-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261212T203000
+DTEND:20261212T223000
+SUMMARY:TESTRUN #1 (Scalito & Vali\, DJ Prime\, Heiko & Önder)
+DESCRIPTION:Drum'n'Bass\, Dubstep\, Breakbeats\, Jungle
+URL:https://www.hemperium.de/?post_type=tribe_events
+LOCATION:Hemperium\, Ulm
+CATEGORIES:PARTY,DRUM-N-BASS
 END:VEVENT
 
 BEGIN:VEVENT
 UID:ulm-event-sondaschule-2026-12-15-roxy-ulm
-DTSTAMP:20261111T030601Z
+DTSTAMP:20261209T030000Z
 DTSTART:20261215T200000
 DTEND:20261215T220000
 SUMMARY:Sondaschule
@@ -308,39 +128,279 @@ CATEGORIES:CONCERT,SKA-PUNK
 END:VEVENT
 
 BEGIN:VEVENT
-UID:ulm-event-fliegende-haie-2026-12-18-roxy-ulm
-DTSTAMP:20261111T030601Z
+UID:ulm-event-jazz-jam-2026-12-17-gold-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261217T200000
+DTEND:20261217T220000
+SUMMARY:Jazz Jam
+DESCRIPTION:Jam Session
+URL:https://dasgold.org/programm/
+LOCATION:GOLD\, Neu-Ulm
+CATEGORIES:CONCERT,JAZZ
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-fliegende-haie-lis-2026-12-18-club-schilli-ulm
+DTSTAMP:20261209T030000Z
 DTSTART:20261218T200000
 DTEND:20261218T220000
-SUMMARY:Fliegende Haie
-DESCRIPTION:Electro-Pop
+SUMMARY:Fliegende Haie & LISÆ
+DESCRIPTION:Electro-Pop / Hip Hop
 URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,ELECTRO-PO
+LOCATION:Club Schilli\, Ulm
+CATEGORIES:CONCERT,ELECTRO-POP
 END:VEVENT
 
 BEGIN:VEVENT
-UID:ulm-event-ich-amp-herr-meyer-2026-12-20-roxy-ulm
-DTSTAMP:20261111T030601Z
-DTSTART:20261220T200000
-DTEND:20261220T220000
-SUMMARY:Ich &amp\; Herr Meyer
-DESCRIPTION:Familienkonzert/Weihnachts-Show - 14 Uhr
+UID:ulm-event-accept-support-dynazty-tailgunner-2026-12-18-ratiopharm-arena-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261218T200000
+DTEND:20261218T220000
+SUMMARY:Accept (Support: Dynazty\, Tailgunner)
+DESCRIPTION:Metal
 URL:https://www.hinterland-rocks.de/clubland/ulm/
-LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,FAMILIENKO
+LOCATION:Ratiopharm-Arena\, Neu-Ulm
+CATEGORIES:CONCERT,METAL
 END:VEVENT
 
 BEGIN:VEVENT
-UID:ulm-event-van-holzen-2026-12-29-roxy-ulm
-DTSTAMP:20261111T030601Z
+UID:ulm-event-all-indie-2026-12-18-gold-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261218T210000
+DTEND:20261218T230000
+SUMMARY:All Indie
+DESCRIPTION:DJ
+URL:https://dasgold.org/programm/
+LOCATION:GOLD\, Neu-Ulm
+CATEGORIES:PARTY,INDIE
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-metal-night-endless-curse-metavoid-alibi-2026-12-19-hexenhaus-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261219T200000
+DTEND:20261219T220000
+SUMMARY:Metal-Night: Endless Curse\, Metavoid\, Alibi For A Murder\, Worm Cluster
+DESCRIPTION:Metal
+URL:https://www.hinterland-rocks.de/clubland/ulm/
+LOCATION:Hexenhaus\, Ulm
+CATEGORIES:CONCERT,METAL
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-jesus-george-2026-12-19-bonanzbar-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261219T200000
+DTEND:20261219T220000
+SUMMARY:Jesus George
+DESCRIPTION:Cover-Rock
+URL:https://www.hinterland-rocks.de/clubland/ulm/
+LOCATION:Bonanzbar\, Neu-Ulm
+CATEGORIES:CONCERT,ROCK
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-zoro-myron-2026-12-19-gold-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261219T200000
+DTEND:20261219T220000
+SUMMARY:Zoro & Myron
+DESCRIPTION:Freiburg
+URL:https://dasgold.org/programm/
+LOCATION:GOLD\, Neu-Ulm
+CATEGORIES:CONCERT
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-ich-herr-meyer-2026-12-20-roxy-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261220T140000
+DTEND:20261220T160000
+SUMMARY:Ich & Herr Meyer
+DESCRIPTION:Familienkonzert / Weihnachts-Show
+URL:https://www.hinterland-rocks.de/clubland/ulm/
+LOCATION:Roxy\, Ulm
+CATEGORIES:CONCERT,FAMILY
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-between-the-bars-x-gold-x-mas-2026-12-23-gold-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261223T200000
+DTEND:20261223T220000
+SUMMARY:Between the Bars x GOLD x-Mas
+DESCRIPTION:Bar
+URL:https://dasgold.org/programm/
+LOCATION:GOLD\, Neu-Ulm
+CATEGORIES:PARTY
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-christmas-inna-dancehall-sound-ambassado-2026-12-26-hemperium-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261226T203000
+DTEND:20261226T223000
+SUMMARY:Christmas inna Dancehall (Sound Ambassadors\, Montaro)
+DESCRIPTION:Dancehall-Reggae
+URL:https://www.hemperium.de/?post_type=tribe_events
+LOCATION:Hemperium\, Ulm
+CATEGORIES:PARTY,REGGAE
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-irish-rock-festival-uncle-bard-the-dirty-2026-12-27-ratiopharm-arena-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261227T200000
+DTEND:20261227T220000
+SUMMARY:Irish Rock Festival: Uncle Bard & The Dirty Bastards\, Shamrock
+DESCRIPTION:Irish Rock
+URL:https://www.hinterland-rocks.de/clubland/ulm/
+LOCATION:Ratiopharm-Arena\, Neu-Ulm
+CATEGORIES:CONCERT,IRISH-ROCK
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-j-b-o-2026-12-28-ratiopharm-arena-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261228T200000
+DTEND:20261228T220000
+SUMMARY:J.B.O.
+DESCRIPTION:Fun-Metal
+URL:https://www.hinterland-rocks.de/clubland/ulm/
+LOCATION:Ratiopharm-Arena\, Neu-Ulm
+CATEGORIES:CONCERT,METAL
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-die-autos-2026-12-28-gold-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261228T200000
+DTEND:20261228T220000
+SUMMARY:Die Autos
+DESCRIPTION:Ulm
+URL:https://dasgold.org/programm/
+LOCATION:GOLD\, Neu-Ulm
+CATEGORIES:CONCERT
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-van-holzen-support-heisskalt-2026-12-29-roxy-ulm
+DTSTAMP:20261209T030000Z
 DTSTART:20261229T200000
 DTEND:20261229T220000
-SUMMARY:Van Holzen
+SUMMARY:Van Holzen (Support: Heisskalt)
 DESCRIPTION:Alternative-Rock
 URL:https://www.hinterland-rocks.de/clubland/ulm/
 LOCATION:Roxy\, Ulm
-CATEGORIES:CONCERT,ALTERNATIV
+CATEGORIES:CONCERT,ALTERNATIVE
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-silvester-show-ariane-muller-gaste-2026-12-31-roxy-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261231T170000
+DTEND:20261231T190000
+SUMMARY:Silvester-Show: Ariane Müller & Gäste
+DESCRIPTION:Silvester-Show
+URL:https://www.hinterland-rocks.de/clubland/ulm/
+LOCATION:Roxy\, Ulm
+CATEGORIES:CONCERT,SHOW
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-silvester-show-ariane-muller-gaste-2026-12-31-roxy-ulm-2100
+DTSTAMP:20261209T030000Z
+DTSTART:20261231T210000
+DTEND:20261231T230000
+SUMMARY:Silvester-Show: Ariane Müller & Gäste
+DESCRIPTION:Silvester-Show (ausverkauft)
+URL:https://www.hinterland-rocks.de/clubland/ulm/
+LOCATION:Roxy\, Ulm
+CATEGORIES:CONCERT,SHOW
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-silvestergala-mit-jiving-sister-fanny-2026-12-31-gold-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20261231T210000
+DTEND:20261231T230000
+SUMMARY:Silvestergala mit Jiving Sister Fanny
+DESCRIPTION:Silvester
+URL:https://dasgold.org/programm/
+LOCATION:GOLD\, Neu-Ulm
+CATEGORIES:CONCERT,PARTY
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-scalito-s-birstday-hemp-n-bass-2027-01-05-hemperium-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20270105T203000
+DTEND:20270105T223000
+SUMMARY:Scalito's Birstday Hemp'n'Bass
+DESCRIPTION:Bass
+URL:https://www.hemperium.de/?post_type=tribe_events
+LOCATION:Hemperium\, Ulm
+CATEGORIES:PARTY,BASS
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-deutschunterricht-2027-01-09-hemperium-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20270109T203000
+DTEND:20270109T223000
+SUMMARY:Deutschunterricht
+DESCRIPTION:Party
+URL:https://www.hemperium.de/?post_type=tribe_events
+LOCATION:Hemperium\, Ulm
+CATEGORIES:PARTY
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-nachtkinder-2027-01-21-gold-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20270121T200000
+DTEND:20270121T220000
+SUMMARY:Nachtkinder
+DESCRIPTION:Nürnberg
+URL:https://dasgold.org/programm/
+LOCATION:GOLD\, Neu-Ulm
+CATEGORIES:CONCERT
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-let-s-dance-80-s-2027-01-29-gold-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20270129T200000
+DTEND:20270129T220000
+SUMMARY:Let's Dance 80's
+DESCRIPTION:DJ
+URL:https://dasgold.org/programm/
+LOCATION:GOLD\, Neu-Ulm
+CATEGORIES:PARTY,80S
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-verrat-uberfall-2027-02-05-hemperium-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20270205T203000
+DTEND:20270205T223000
+SUMMARY:Verrat & Überfall
+DESCRIPTION:Punk-Rock
+URL:https://www.hemperium.de/?post_type=tribe_events
+LOCATION:Hemperium\, Ulm
+CATEGORIES:CONCERT,PUNK-ROCK
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ulm-event-lemony-rug-2027-02-06-gold-neu-ulm
+DTSTAMP:20261209T030000Z
+DTSTART:20270206T200000
+DTEND:20270206T220000
+SUMMARY:Lemony Rug
+DESCRIPTION:Hamburg
+URL:https://dasgold.org/programm/
+LOCATION:GOLD\, Neu-Ulm
+CATEGORIES:CONCERT
 END:VEVENT
 
 END:VCALENDAR
